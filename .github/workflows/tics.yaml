@@ -21,7 +21,7 @@ jobs:
           node-version: 24
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.3.14
+          bun-version: 1.5.0
       - name: install frontend dependencies
         working-directory: ui
         run: bun install --frozen-lockfile
@@ -36,7 +36,7 @@ jobs:
           mkdir .cover
           mv coverage.xml .cover/coverage.xml
       - name: Run TICS analysis with github-action
-        uses: tiobe/tics-github-action@016a4d79f3027fe7b4a2901619a58c745ab7cadf # v3
+        uses: tiobe/tics-github-action@333078bc527399e5916a166bd1a3a788be5a01a9 # v3
         with:
           mode: qserver
           project: notary
